@@ -22,3 +22,7 @@ java Main
 ```
 
 The output is the printed shipment notice and checkout receipt.
+
+## Screenshots
+
+No screenshots are included in this repository yet.
